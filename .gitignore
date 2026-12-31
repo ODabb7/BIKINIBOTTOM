@@ -1,1 +1,16 @@
+# Visual Studio temporary files
 .vs/
+Debug/
+Release/
+x64/
+x86/
+ipch/
+
+# Build files
+*.obj
+*.pdb
+*.ilk
+*.exe
+*.log
+*.tlog
+
